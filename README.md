@@ -1,13 +1,23 @@
 # 潘朵拉魔盒（車友版）— 納智捷 n7 車機 App
 
-> ⚠ 車友自製軟體，**不是納智捷原廠出品**。需要**已經 root、可以 adb 偵錯**的車機。修改車機軟體可能影響保固，使用風險自行承擔。
+> ⚠ 車主個人自製、免費分享的軟體，**不是納智捷或任何原廠出品，也沒有經過原廠認證**。需要**已經 root、可以 adb 偵錯**的車機。
+
+## ⚖ 使用條款與免責聲明（重點）
+完整條款在 Pandora OTA →「⚖ 條款」，第一次打開要同意才能使用。
+- root、開啟偵錯、安裝非原廠軟體可能影響原廠保固、讓原廠更新失敗或需要重灌，**風險與費用自行承擔**。
+- **行駛中請勿操作**。環景、盲點自動開環景、行車紀錄、哨兵等都只是輔助，可能延遲、失效或沒錄到，不能當作安全設備。
+- 本軟體只讀取原廠訊號，不修改原廠盲點警示、倒車畫面；發現原廠功能異常請立即停用並回報。
+- 車外喊話、車外音效、聲浪、錄影錄音請遵守噪音、交通安全、個人資料保護等法規，不要騷擾他人或散布他人影像。
+- 不蒐集個人資料；只有按「🐞 回報問題」才會送出你填寫的內容與版本資訊給作者。
+- 會用到 GitHub、ntfy、Tailscale、語音模型網站等第三方服務，可能變更或停止。
+- 贊助是自由樂捐，不是購買，不代表任何保固、客服或功能承諾。
+- 不得販售、收費安裝或修改後冒名散布。在法律允許的最大範圍內，作者不負擔因使用或無法使用本軟體造成的損害。
 
 ## 安裝
 1. 電腦安裝 adb（Android SDK Platform-Tools），用 USB 或 Wi-Fi 偵錯連上車機。
 2. 下載 [Pandora OTA](https://raw.githubusercontent.com/ab0953366081-lab/pandora-apps-public/main/apk/com.example.pandoraota.apk)，用 `adb install` 安裝到車機。
-3. 打開 Pandora OTA → 按「🔄 重新整理」→「⬆ 一鍵更新全部」，會自動安裝其他 App 並開好權限。
-4. 打開潘朵拉魔盒，閱讀使用須知。
-5. 手機安裝 [N7 手機大聲公](https://raw.githubusercontent.com/ab0953366081-lab/pandora-apps-public/main/phone/com.example.n7remote.apk)，在車機魔盒按「📡遠端」→「👁 顯示配對碼」，用手機掃 QR Code 配對。
+3. 打開 Pandora OTA → 閱讀並同意使用條款 →「⬆ 一鍵更新全部」，會自動安裝其他 App；每張卡片按「🔑 自動授權」開好權限。
+4. 手機安裝 [N7 手機大聲公](https://raw.githubusercontent.com/ab0953366081-lab/pandora-apps-public/main/phone/com.example.n7remote.apk)（或在 OTA 按「📱 手機 App」掃 QR Code），在車機魔盒「🧰 工具箱 → 📡 遠端 → 手機配對」，用手機掃 QR Code 配對。
 
 ## 更新
 車機：Pandora OTA →「⬆ 一鍵更新全部」。手機：App 設定 →「檢查更新」。
